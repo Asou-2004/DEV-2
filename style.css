@@ -1,0 +1,28 @@
+table{
+    color: brown;
+}
+.td{
+    background-color: bisque;
+}
+.td2{
+    background-color: brown;
+    color: bisque;
+}
+.td3{
+        background-color: bisque;
+
+}
+.td4{
+       background-color: brown;
+    color: bisque;
+}
+.td5{
+            background-color: bisque;
+
+}
+.tr:hover{
+    background-color: brown;
+}
+.tr{
+    color:black;
+}
